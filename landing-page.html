@@ -1,0 +1,221 @@
+<!doctype HTML5>
+<html lang="en">
+    <head>
+        <title>Desi & Co</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <style>
+        body{
+            margin:0%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            background-color:rgb(77, 212, 167);
+            padding: 15px;
+        }
+        .logo{
+            color:brown;
+            font-size: 30px;
+        }
+        nav ul{
+            list-style:none;
+            display: flex;
+            gap: 15px;
+
+        }
+        nav a{ 
+            color:rgb(24, 116, 116);
+            text-decoration:none;
+
+        }
+        nav a:hover{
+            color: azure;
+        }
+        .hero{
+            background-color:#f4a261; 
+            text-align: center;
+            padding: 50px;
+        }
+        .hero h1{
+            font-size: 50px;
+        }
+        .hero p{
+            font-size: 18px;
+            margin: 10px 0;
+        }
+      .hero button{
+  padding: 12px 25px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 20px;
+}
+
+.hero button:hover{
+  background-color: #333;
+}
+        
+        .menu h2{
+    text-align: center;
+    font-size: 40px;
+    color: #e76f51;
+    margin: 30px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+        th{
+            background-color:#2a9d8f; 
+            color: white;
+        }
+            table{
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px auto;
+        }
+
+        tr:nth-child(even){
+        background-color: #f2f2f2;
+        }
+
+        th ,td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        .Contact form{
+            max-width: 400px;
+            margin: auto;
+            background-color: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input, textarea{
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input:focus, textarea:focus{
+            border-color: #2a9d8f;
+            outline: none;
+        }
+          .Contact button{
+            width: 100%;
+            background-color: #2a9d8f;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .Contact button:hover{
+            background-color: #21867a;
+        }
+         .Contact h2{
+            text-align: center;
+        
+        }
+    
+    </style>
+<body>
+    <nav>
+        <div class="logo">Desi & Co</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+    </nav>
+    <section class="hero">
+        <h1>Welcome to Desi & Co</h1>
+        <p>Delicious Desi Food made with love</p>
+        <button onclick="alert('Order placed!')">Order Now</button>
+
+    </section>
+     
+    <section class="menu">
+        <h2>MENU</h2>
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Biryani</td>
+                <td> Rs 250 </td>
+
+            </tr>
+            <tr>
+                <td>Karhai</td>
+                <td>Rs 500</td>
+            </tr>
+            <tr>
+                <td>Seekh Kabab</td>
+                <td> Rs 200 </td>
+        
+            </tr>
+            <tr>
+                <td>Pulao</td>
+                <td>Rs 300</td>
+            </tr>
+            <tr>
+                <td>Mutton qeema</td>
+                <td>Rs 700</td>
+            </tr>
+            <tr>
+                <td>Haleem</td>
+                <td>Rs 300</td>
+            </tr>
+            <tr>
+                <td>Nihri</td>
+                <td>Rs 200</td>
+            </tr>
+            <tr>
+            <td>Chicken Tikka </td>
+            <td>Rs 300</td>
+        </tr>
+        <tr>
+            <td>Malai Boti</td>
+            <td>Rs 400</td>
+        </tr>
+        <tr>
+            <td>Rshmi Kabab</td>
+            <td>Rs 350</td>
+        </tr>
+        <tr>
+            <td>Ziger Burger</td>
+            <td>Rs 300 </td>
+        
+        </tr>
+        <tr>
+            <td>Mint Lemonade</td>
+            <td>Rs 150</td>
+        </tr>
+        <tr>
+            <td>Lassi</td>
+            <td>Rs 150</td>
+        </tr>
+        <tr>
+            <td>Tea</td>
+            <td>Rs 70</td>
+        </tr>
+        </table>
+    </section>
+
+<section class="Contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text"placeholder="Your Name"><br>
+        <input type="Email"placeholder="Your Email"><br>
+        <textarea placeholder="Your Messsage"></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+</body>
+
